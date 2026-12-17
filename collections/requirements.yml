@@ -2,8 +2,13 @@
 collections:
   - name: ansible.controller
     version: ">=4.6.0"
+    source: https://console.redhat.com/api/automation-hub/
   - name: ansible.platform
     version: ">=2.5.0"
+    source: https://console.redhat.com/api/automation-hub/
   - name: community.general
     version: ">=11.4.0"
+  - name: infra.support_assist
+    version: ">=2.2.0"
+    source: https://console.redhat.com/api/automation-hub/content/validated/
 ...
